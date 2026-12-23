@@ -5,4 +5,7 @@ source 'https://rubygems.org'
 gem 'psych', '~> 3.0'
 gem 'rails', '~> 6.0.0'
 
+# This Rails version does not load with concurrent-ruby >= 1.3.5, which no longer requires `logger` when loaded.
+gem 'concurrent-ruby', '< 1.3.5'
+
 gemspec path: '../'
