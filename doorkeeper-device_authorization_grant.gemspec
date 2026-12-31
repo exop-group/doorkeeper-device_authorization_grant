@@ -21,7 +21,7 @@ Gem::Specification.new do |spec|
 
   spec.required_ruby_version = '>= 3.1'
 
-  spec.add_dependency 'doorkeeper', '~> 5.5'
+  spec.add_dependency 'doorkeeper', '>= 5.5', '< 7'
 
   spec.add_development_dependency 'rubocop', '~> 1.23'
   spec.add_development_dependency 'rubocop-performance', '~> 1.12'
