@@ -24,6 +24,11 @@ module Doorkeeper
             false
           end
 
+          # Read by Doorkeeper >= 6 when issuing a token.
+          def @server.public_client_access_token_expires_in
+            nil
+          end
+
           @expired_device_grant = DeviceGrant.create!(
             created_at: 61.seconds.ago,
             application: @application,
